@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="rkCbxDlybybfm21H8Lg7">
-    <mxGraphModel dx="3042" dy="1504" grid="0" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3106" dy="1594" grid="0" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -275,7 +275,8 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="rZWtiYptZ7uuL0Ew6qAT-83" edge="1" parent="1" source="rZWtiYptZ7uuL0Ew6qAT-41" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#1f5fbf;fontColor=#1f5fbf;labelBackgroundColor=#ffffff;" target="rZWtiYptZ7uuL0Ew6qAT-61" value="today: Σ actual">
-          <mxGeometry relative="1" as="geometry">
+          <mxGeometry relative="1" x="0.1349" y="20" as="geometry">
+            <mxPoint x="-17" y="10" as="offset" />
             <Array as="points">
               <mxPoint x="595" y="-131.5" />
               <mxPoint x="595" y="-208" />
@@ -299,7 +300,8 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="rZWtiYptZ7uuL0Ew6qAT-86" edge="1" parent="1" source="rZWtiYptZ7uuL0Ew6qAT-43" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#7b4fa0;fontColor=#7b4fa0;labelBackgroundColor=#ffffff;" target="rZWtiYptZ7uuL0Ew6qAT-60" value="Σ baseline">
-          <mxGeometry relative="1" x="-0.1771" as="geometry">
+          <mxGeometry relative="1" x="-0.2861" y="14" as="geometry">
+            <mxPoint x="1" y="1" as="offset" />
             <Array as="points">
               <mxPoint x="395" y="183.5" />
               <mxPoint x="615" y="183.5" />
@@ -312,8 +314,8 @@
           <mxGeometry relative="1" x="-0.1995" as="geometry">
             <Array as="points">
               <mxPoint x="395" y="183.5" />
-              <mxPoint x="623" y="183.5" />
-              <mxPoint x="623" y="-158.5" />
+              <mxPoint x="630" y="183.5" />
+              <mxPoint x="630" y="-158.5" />
             </Array>
             <mxPoint x="226.48000000000002" y="223.32000000000005" as="sourcePoint" />
           </mxGeometry>
@@ -328,18 +330,6 @@
               <mxPoint x="640" y="-208" />
             </Array>
           </mxGeometry>
-        </mxCell>
-        <mxCell id="rZWtiYptZ7uuL0Ew6qAT-89" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;arcSize=4;fontSize=11;fontColor=#000000;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;How an actual gets its month (ServiceNow, nightly)&lt;/b&gt;&lt;br&gt;Each processed expense line is added to the &quot;actual&quot; of the breakdown row of its cost plan and of the month of its &lt;b&gt;date&lt;/b&gt;.&lt;br&gt;- Time card lines: the worked days (a week over a month end is split).&lt;br&gt;- SAP lines: date = 15th of the SAP posting month (samples on KON).&lt;br&gt;Example:&amp;nbsp;&lt;div&gt;&amp;nbsp; &amp;nbsp;EXP0342847, date 01-07-2026, 690.00 → FY26/27: Jul;&amp;nbsp;&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp;EXP0355750, date 15-09-2026, -38,541.67 → FY26/27: Sep.&lt;/div&gt;" vertex="1">
-          <mxGeometry height="125" width="450" x="682" y="130" as="geometry" />
-        </mxCell>
-        <mxCell id="rZWtiYptZ7uuL0Ew6qAT-90" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;arcSize=4;fontSize=11;fontColor=#000000;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Today (as specified in the requirement)&lt;/b&gt;&lt;br&gt;The report reads cost_plan_breakdown only, never an expense line.&lt;br&gt;U = Σ actual of the FY months = T - V (61 of 61 rows of the export of 14-12).&lt;br&gt;X = Σ actual of all months. Monthly actuals: reporting month, project cost plans only." vertex="1">
-          <mxGeometry height="110" width="450" x="682" y="275" as="geometry" />
-        </mxCell>
-        <mxCell id="rZWtiYptZ7uuL0Ew6qAT-91" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;arcSize=4;fontSize=11;fontColor=#000000;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;Requested by TBS (KON test, export of 14-12-2026)&lt;/b&gt;&lt;br&gt;U, X and the monthly actuals from fm_expense_line.amount; new Internal / External / Separate Overall Actuals.&lt;br&gt;Open: date rule (Q1), which lines (Q2), Remaining columns (Q3), monthly split (Q4), new columns (Q5)." vertex="1">
-          <mxGeometry height="95" width="450" x="682" y="405" as="geometry" />
-        </mxCell>
-        <mxCell id="rZWtiYptZ7uuL0Ew6qAT-92" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;arcSize=4;fontSize=11;fontColor=#000000;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Where the two paths differ (KON, 61 projects of the export)&lt;/b&gt;&lt;br&gt;- Expense lines without a cost plan never reach a breakdown (PRJ0044969: 123,080.13).&lt;br&gt;- Derived lines (parent / base_expense) carry the same amount again (PRJ0046843: lines 6,348.00, cost plan 3,174.00).&lt;br&gt;- &quot;Updated&quot; is not the cost month (PRJ0045582: 19,756.08 dated in FY26/27, 151,302.12 updated since 01-07-2026).&lt;br&gt;By date, the expense lines equal U for 57 of 61 projects; the other 4 are exactly twice U." vertex="1">
-          <mxGeometry height="124" width="450" x="682" y="520" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
