@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" pages="7">
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" pages="8">
   <diagram name="all" id="70snwM10G9RLVR_uvg1D">
     <mxGraphModel dx="2185" dy="358" grid="0" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="0" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
       <root>
@@ -1311,6 +1311,149 @@
         </mxCell>
         <mxCell id="y578fc2lkKVI6xUaZfkh-121" parent="RGOiq4gey57imG2aMLxf-1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;align=left;verticalAlign=top;fontSize=11;size=20;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;ul style=&quot;list-style-position: inside;&quot;&gt;&lt;li&gt;A5 - Answer to Q5. No blocker: the merged group can carry both roles and nothing on the instance refers to either group. But on DEV the merge is only half done.&lt;br&gt;&lt;ul style=&quot;list-style-position: inside;&quot;&gt;&lt;br&gt;&lt;li&gt;What happened? ITBM_Demand_Managers was renamed to ITBM_Demand_Project_Managers (LDAP name still cn=ITBM_Demand_Managers); its roles were not touched. ITBM_Project_Managers was set inactive;&lt;/li&gt;&lt;br&gt;&lt;li&gt;To do to finish the merge.&lt;br&gt;&lt;ul style=&quot;list-style-position: inside;&quot;&gt;&lt;br&gt;&lt;li&gt;PMO decision: may every member of the merged group create and delete budget lines and set the planned flag (portfolio_manager)? If not: replace it_portfolio_manager in the group by it_project_manager; portfolio rights stay in ITBM_Demand_Coordination_Managers and ITBM_PMO, which hold it_portfolio_manager.&lt;/li&gt;&lt;br&gt;&lt;li&gt;Rename the LDAP entry cn=ITBM_Demand_Managers to the new group name, so that IAM and ServiceNow agree.&lt;/li&gt;&lt;br&gt;&lt;li&gt;Description of the merged group for IAM, for example: &quot;SPM: demand manager and project manager. Create and edit demands, projects, cost plans and resource plans; read portfolios and the Strategic Planning Workspace.&quot;&lt;/li&gt;&lt;br&gt;&lt;/ul&gt;&lt;br&gt;&lt;/li&gt;&lt;br&gt;&lt;/ul&gt;&lt;br&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
           <mxGeometry height="255" width="758" x="183" y="826" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="ALbDnxlhWfnyxw63Dk9m" name="Page-8">
+    <mxGraphModel dx="2338" dy="1762" grid="0" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="oNCA81RwpUx4zt7APgKK-1" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="cost_plan_breakdown &lt;span style=&quot;font-weight:normal&quot;&gt;(prefix cpb)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="186" width="280" x="-583" y="-68" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-2" parent="oNCA81RwpUx4zt7APgKK-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontStyle=1;" value="PK&amp;nbsp; sys_id" vertex="1">
+          <mxGeometry height="26" width="280" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-3" parent="oNCA81RwpUx4zt7APgKK-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontStyle=1;" value="FK&amp;nbsp; cost_plan → cost_plan" vertex="1">
+          <mxGeometry height="26" width="280" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-4" parent="oNCA81RwpUx4zt7APgKK-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;" value="FK&amp;nbsp; fiscal_period → fiscal_period" vertex="1">
+          <mxGeometry height="26" width="280" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-5" parent="oNCA81RwpUx4zt7APgKK-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;" value="cost_default_currency (planned cost)" vertex="1">
+          <mxGeometry height="26" width="280" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-6" parent="oNCA81RwpUx4zt7APgKK-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;" value="breakdown_type (Requirement | Task)" vertex="1">
+          <mxGeometry height="26" width="280" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-7" parent="oNCA81RwpUx4zt7APgKK-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontColor=#888888;fontStyle=2;" value="planning_item: Task rows only (not used)" vertex="1">
+          <mxGeometry height="26" width="280" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-8" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" value="cost_plan &lt;span style=&quot;font-weight:normal&quot;&gt;(prefix cp)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="160" width="250" x="-173" y="-68" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-9" parent="oNCA81RwpUx4zt7APgKK-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontStyle=1;" value="PK&amp;nbsp; sys_id" vertex="1">
+          <mxGeometry height="26" width="250" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-10" parent="oNCA81RwpUx4zt7APgKK-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontStyle=1;" value="FK&amp;nbsp; task → task (demand or project)" vertex="1">
+          <mxGeometry height="26" width="250" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-11" parent="oNCA81RwpUx4zt7APgKK-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;" value="name" vertex="1">
+          <mxGeometry height="26" width="250" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-12" parent="oNCA81RwpUx4zt7APgKK-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;" value="u_cost_source (internal | external)" vertex="1">
+          <mxGeometry height="26" width="250" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-13" parent="oNCA81RwpUx4zt7APgKK-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;" value="expense_type" vertex="1">
+          <mxGeometry height="26" width="250" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-14" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" value="task &lt;span style=&quot;font-weight:normal&quot;&gt;(prefix tsk)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="186" width="290" x="207" y="-68" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-15" parent="oNCA81RwpUx4zt7APgKK-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontStyle=1;" value="PK&amp;nbsp; sys_id" vertex="1">
+          <mxGeometry height="26" width="290" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-16" parent="oNCA81RwpUx4zt7APgKK-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontStyle=1;" value="sys_class_name (dmn_demand | pm_project)" vertex="1">
+          <mxGeometry height="26" width="290" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-17" parent="oNCA81RwpUx4zt7APgKK-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontStyle=1;" value="state (number, meaning depends on class)" vertex="1">
+          <mxGeometry height="26" width="290" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-18" parent="oNCA81RwpUx4zt7APgKK-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;" value="number" vertex="1">
+          <mxGeometry height="26" width="290" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-19" parent="oNCA81RwpUx4zt7APgKK-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;" value="short_description" vertex="1">
+          <mxGeometry height="26" width="290" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-20" parent="oNCA81RwpUx4zt7APgKK-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontColor=#888888;fontStyle=2;" value="no planning item, no u_value_stream field" vertex="1">
+          <mxGeometry height="26" width="290" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-21" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#e1f5e1;strokeColor=#5b9a5b;fontSize=13;" value="sn_align_core_planning_item &lt;span style=&quot;font-weight:normal&quot;&gt;(prefix pi)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="186" width="320" x="657" y="-68" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-22" parent="oNCA81RwpUx4zt7APgKK-21" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontStyle=1;" value="PK&amp;nbsp; sys_id" vertex="1">
+          <mxGeometry height="26" width="320" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-23" parent="oNCA81RwpUx4zt7APgKK-21" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontStyle=1;" value="execution_entity_item → task sys_id" vertex="1">
+          <mxGeometry height="26" width="320" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-24" parent="oNCA81RwpUx4zt7APgKK-21" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;" value="execution_entity_table (demand | project)" vertex="1">
+          <mxGeometry height="26" width="320" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-25" parent="oNCA81RwpUx4zt7APgKK-21" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontStyle=1;" value="FK&amp;nbsp; u_value_stream → cmn_value_stream" vertex="1">
+          <mxGeometry height="26" width="320" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-26" parent="oNCA81RwpUx4zt7APgKK-21" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;" value="number" vertex="1">
+          <mxGeometry height="26" width="320" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-27" parent="oNCA81RwpUx4zt7APgKK-21" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;" value="sys_class_name" vertex="1">
+          <mxGeometry height="26" width="320" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-28" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=13;dashed=1;" value="cmn_value_stream &lt;span style=&quot;font-weight:normal&quot;&gt;(not joined)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="108" width="270" x="1107" y="-68" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-29" parent="oNCA81RwpUx4zt7APgKK-28" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontStyle=1;" value="PK&amp;nbsp; sys_id" vertex="1">
+          <mxGeometry height="26" width="270" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-30" parent="oNCA81RwpUx4zt7APgKK-28" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;" value="name (A2D, R2R, ...) = chart group" vertex="1">
+          <mxGeometry height="26" width="270" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-31" parent="oNCA81RwpUx4zt7APgKK-28" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;" value="u_bpo, u_dpo (owners, by dot-walk)" vertex="1">
+          <mxGeometry height="26" width="270" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-32" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" value="u_state_map &lt;span style=&quot;font-weight:normal&quot;&gt;(prefix map)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="186" width="320" x="658" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-33" parent="oNCA81RwpUx4zt7APgKK-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontStyle=1;" value="PK&amp;nbsp; sys_id" vertex="1">
+          <mxGeometry height="26" width="320" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-34" parent="oNCA81RwpUx4zt7APgKK-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontStyle=1;" value="u_class (dmn_demand | pm_project)" vertex="1">
+          <mxGeometry height="26" width="320" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-35" parent="oNCA81RwpUx4zt7APgKK-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontStyle=1;" value="u_state (number)" vertex="1">
+          <mxGeometry height="26" width="320" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-36" parent="oNCA81RwpUx4zt7APgKK-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;fontStyle=1;" value="u_label (&quot;Demand: Submitted&quot;) = filter value" vertex="1">
+          <mxGeometry height="26" width="320" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-37" parent="oNCA81RwpUx4zt7APgKK-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;" value="u_type (Demand | Project)" vertex="1">
+          <mxGeometry height="26" width="320" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-38" parent="oNCA81RwpUx4zt7APgKK-32" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;fontSize=12;" value="u_order" vertex="1">
+          <mxGeometry height="26" width="320" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-39" edge="1" parent="1" source="oNCA81RwpUx4zt7APgKK-9" style="edgeStyle=entityRelationEdgeStyle;html=1;fontSize=11;endArrow=ERmany;startArrow=ERmandOne;endFill=0;startFill=0;strokeWidth=1.5;labelBackgroundColor=#ffffff;" target="oNCA81RwpUx4zt7APgKK-3" value="cp_sys_id =&lt;br&gt;cpb_cost_plan&lt;br&gt;&lt;i&gt;inner join&lt;/i&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-40" edge="1" parent="1" source="oNCA81RwpUx4zt7APgKK-15" style="edgeStyle=entityRelationEdgeStyle;html=1;fontSize=11;endArrow=ERmany;startArrow=ERmandOne;endFill=0;startFill=0;strokeWidth=1.5;labelBackgroundColor=#ffffff;" target="oNCA81RwpUx4zt7APgKK-10" value="tsk_sys_id =&lt;br&gt;cp_task&lt;br&gt;&lt;i&gt;inner join&lt;/i&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-41" edge="1" parent="1" source="oNCA81RwpUx4zt7APgKK-23" style="edgeStyle=entityRelationEdgeStyle;html=1;fontSize=11;endArrow=ERmandOne;startArrow=ERmandOne;endFill=0;startFill=0;strokeWidth=1.5;labelBackgroundColor=#ffffff;" target="oNCA81RwpUx4zt7APgKK-15" value="pi_execution_entity_item&lt;br&gt;= tsk_sys_id&lt;br&gt;&lt;i&gt;inner join&lt;/i&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-42" edge="1" parent="1" source="oNCA81RwpUx4zt7APgKK-34" style="edgeStyle=entityRelationEdgeStyle;html=1;fontSize=11;endArrow=ERmany;startArrow=ERmandOne;endFill=0;startFill=0;strokeWidth=1.5;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#d79b00;" target="oNCA81RwpUx4zt7APgKK-16" value="class">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-43" edge="1" parent="1" source="oNCA81RwpUx4zt7APgKK-35" style="edgeStyle=entityRelationEdgeStyle;html=1;fontSize=11;endArrow=ERmany;startArrow=ERmandOne;endFill=0;startFill=0;strokeWidth=1.5;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#d79b00;" target="oNCA81RwpUx4zt7APgKK-17" value="state">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-44" edge="1" parent="1" source="oNCA81RwpUx4zt7APgKK-29" style="edgeStyle=entityRelationEdgeStyle;html=1;fontSize=11;endArrow=ERmany;startArrow=ERmandOne;endFill=0;startFill=0;strokeWidth=1.5;labelBackgroundColor=#ffffff;dashed=1;strokeColor=#999999;" target="oNCA81RwpUx4zt7APgKK-25" value="reference&lt;br&gt;pi_u_value_stream&lt;br&gt;&lt;i&gt;dot-walk, no join&lt;/i&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oNCA81RwpUx4zt7APgKK-45" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=12;fontSize=12;fillColor=#f3eef7;strokeColor=#9673a6;strokeWidth=1.5;" value="&lt;b style=&quot;font-size:14px&quot;&gt;Database view u_cost_plan_state (Cost plan by merged state and value stream)&lt;/b&gt; &lt;span style=&quot;font-size:12px&quot;&gt;joins the five tables above&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;table border=&quot;1&quot; cellpadding=&quot;4&quot; style=&quot;border-collapse:collapse;font-size:12px;width:100%&quot;&gt;&lt;tbody&gt;&lt;tr style=&quot;background: rgb(225, 213, 231);&quot;&gt;&lt;th&gt;Order&lt;/th&gt;&lt;th&gt;Table&lt;/th&gt;&lt;th&gt;Prefix&lt;/th&gt;&lt;th&gt;Where clause&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;100&lt;/td&gt;&lt;td&gt;cost_plan_breakdown&lt;/td&gt;&lt;td&gt;cpb&lt;/td&gt;&lt;td&gt;(base table)&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;200&lt;/td&gt;&lt;td&gt;cost_plan&lt;/td&gt;&lt;td&gt;cp&lt;/td&gt;&lt;td&gt;cp_sys_id = cpb_cost_plan&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;300&lt;/td&gt;&lt;td&gt;task&lt;/td&gt;&lt;td&gt;tsk&lt;/td&gt;&lt;td&gt;tsk_sys_id = cp_task&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;400&lt;/td&gt;&lt;td&gt;u_state_map&lt;/td&gt;&lt;td&gt;map&lt;/td&gt;&lt;td&gt;map_u_class = tsk_sys_class_name &amp;amp;&amp;amp; map_u_state = tsk_state&lt;/td&gt;&lt;/tr&gt;&lt;tr style=&quot;background: rgb(225, 245, 225);&quot;&gt;&lt;td&gt;500&lt;/td&gt;&lt;td&gt;sn_align_core_planning_item &lt;b&gt;(new)&lt;/b&gt;&lt;/td&gt;&lt;td&gt;pi&lt;/td&gt;&lt;td&gt;pi_execution_entity_item = tsk_sys_id&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="232" width="703" x="-508" y="219" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
