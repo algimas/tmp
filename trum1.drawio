@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="2">
+<mxfile host="app.diagrams.net" pages="3">
   <diagram name="atlas" id="rkCbxDlybybfm21H8Lg7">
     <mxGraphModel grid="0" page="0" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -882,6 +882,119 @@
         </mxCell>
         <mxCell id="FgjyN8mWUDWiK0cVy7Hd-128" parent="1" style="text;html=1;align=left;verticalAlign=top;whiteSpace=wrap;fontSize=12;strokeColor=none;fillColor=none;fontColor=#444444;" value="Black crow&#39;s foot: foreign key. Every source is read per project (its FK to pm_project is shown as a row)." vertex="1">
           <mxGeometry height="34" width="420" x="-265" y="1046" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="gy52iQy16GOoo6ZsByyS" name="rolesDemandFlow">
+    <mxGraphModel dx="3017" dy="1594" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-1" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=12;fontFamily=Helvetica;" value="&lt;b&gt;Idea&lt;/b&gt;&lt;br&gt;Idea Portal, every user" vertex="1">
+          <mxGeometry height="60" width="200" x="-646" y="-238" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-2" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=12;fontFamily=Helvetica;" value="&lt;b&gt;Draft&lt;/b&gt;&lt;br&gt;prepared by the requester" vertex="1">
+          <mxGeometry height="60" width="200" x="-370" y="-238" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-3" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=12;fontFamily=Helvetica;" value="&lt;b&gt;Submitted&lt;/b&gt;&lt;br&gt;waiting for screening" vertex="1">
+          <mxGeometry height="60" width="200" x="-94" y="-238" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-4" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=12;fontFamily=Helvetica;" value="&lt;b&gt;Screening&lt;/b&gt;&lt;br&gt;reviewed by IT Architects" vertex="1">
+          <mxGeometry height="60" width="200" x="182" y="-238" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-5" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=12;fontFamily=Helvetica;" value="&lt;b&gt;Qualified&lt;/b&gt;&lt;br&gt;locked for most users" vertex="1">
+          <mxGeometry height="60" width="200" x="458" y="-238" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-6" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=12;fontFamily=Helvetica;" value="&lt;b&gt;Approved&lt;/b&gt;&lt;br&gt;project or work order created" vertex="1">
+          <mxGeometry height="60" width="200" x="734" y="-238" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-7" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=center;verticalAlign=bottom;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Create Task (convert idea)&lt;/b&gt;&lt;br&gt;Central Department&lt;br&gt;Approver" vertex="1">
+          <mxGeometry height="64" width="210" x="-513" y="-310" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-8" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=center;verticalAlign=bottom;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Submit demand&lt;/b&gt;&lt;br&gt;Central Department&lt;br&gt;Approver" vertex="1">
+          <mxGeometry height="64" width="210" x="-237" y="-310" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-9" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=center;verticalAlign=bottom;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Screen&lt;/b&gt;&lt;br&gt;Account Manager Group" vertex="1">
+          <mxGeometry height="64" width="210" x="39" y="-310" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-10" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=center;verticalAlign=bottom;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Qualify&lt;/b&gt;&lt;br&gt;IT Architects" vertex="1">
+          <mxGeometry height="64" width="210" x="315" y="-310" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-11" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=center;verticalAlign=bottom;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Approve &amp;amp; Create Project&lt;/b&gt;&lt;br&gt;Central Department Approver,&lt;br&gt;needs Ready to Approve" vertex="1">
+          <mxGeometry height="64" width="210" x="591" y="-310" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-12" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=12;fontFamily=Helvetica;fontColor=#555555;" value="&lt;b&gt;WHO MAY EDIT IN THIS STAGE&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="600" x="-646" y="-148" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-13" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Idea&lt;/b&gt;&lt;br&gt;Create: every internal user.&lt;br&gt;Edit and delete: it_demand_manager; idea managers edit too." vertex="1">
+          <mxGeometry height="100" width="200" x="-646" y="-124" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-14" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Draft, Submitted, Screening&lt;/b&gt;&lt;br&gt;Edit: demand users and managers (it_demand_user, demand_manager), the user who opened the demand and its collaborators.&lt;br&gt;Mandatory fields are checked by the stage buttons, not by Save.&lt;br&gt;Importance and Urgency: TRUMPF_Account_Manager only. Company: it_demand_user. Type follows the T-Shirt size." vertex="1">
+          <mxGeometry height="100" width="752" x="-370" y="-124" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-15" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Qualified&lt;/b&gt;&lt;br&gt;Edit only TRUMPF_Account_Manager (TH431 - Account Management) or it_pps_admin.&lt;br&gt;Others: button Add comment." vertex="1">
+          <mxGeometry height="100" width="200" x="458" y="-124" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-16" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Approved&lt;/b&gt;&lt;br&gt;Nobody edits (Deny rule).&lt;br&gt;The project or work order takes over." vertex="1">
+          <mxGeometry height="100" width="200" x="734" y="-124" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-17" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="Cost plans, demand tasks, stakeholders and other records under a demand can be changed only while the demand itself can be changed (Deny Unless rules, STRY0106534)." vertex="1">
+          <mxGeometry height="22" width="1640" x="-646" y="-16" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-18" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=12;fontFamily=Helvetica;fontColor=#555555;" value="&lt;b&gt;BACK AND SIDE STEPS&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="600" x="-646" y="22" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-19" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Reject (button per stage)&lt;/b&gt;&lt;br&gt;Draft and Qualified: Central Department Approver&lt;br&gt;Submitted: Account Manager Group&lt;br&gt;Screening: IT Architects&lt;br&gt;Qualified: CD Central Department (inactive group)&lt;br&gt;Roadmap: role it_demand_manager" vertex="1">
+          <mxGeometry height="100" width="810" x="-646" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-20" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Other buttons&lt;/b&gt;&lt;br&gt;Previous Stage: TH431 - Account Management (Screening to Submitted, Qualified to Screening)&lt;br&gt;Screen from Approved: TH431 - Account Management while the project phase is Initiating&lt;br&gt;Defer: role demand_manager (Draft to Qualified)&lt;br&gt;Convert to Demand: role it_demand_manager (sets Draft)&lt;br&gt;Reset to Draft: Central Department Approver - condition looks broken (observation O3)" vertex="1">
+          <mxGeometry height="100" width="810" x="184" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-21" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=12;fontFamily=Helvetica;fontColor=#555555;" value="&lt;b&gt;READY TO APPROVE - NEEDED FOR &amp;quot;APPROVE &amp;amp; CREATE PROJECT&amp;quot;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="20" width="900" x="-646" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-22" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Work Order&lt;/b&gt;&lt;br&gt;Ready to Approve is set when the demand is qualified (business rule)." vertex="1">
+          <mxGeometry height="64" width="300" x="-646" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-23" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;SPM IT Controlling - Project Quality Gate&lt;/b&gt;&lt;br&gt;group SPM IT Controlling&lt;br&gt;only type Project outside the Operational Demands subdepartments; the others start at the next gate" vertex="1">
+          <mxGeometry height="64" width="300" x="-306" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-24" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;IT Account Management Project Quality Gate&lt;/b&gt;&lt;br&gt;no assignment group set (observation O4)" vertex="1">
+          <mxGeometry height="64" width="300" x="34" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-25" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;TBS - IT PMO Backoffice - Project Quality Gate&lt;/b&gt;&lt;br&gt;group TBS - IT PMO Backoffice" vertex="1">
+          <mxGeometry height="64" width="300" x="374" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-26" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;Ready to Approve = true&lt;/b&gt;&lt;br&gt;set when the last gate task is closed" vertex="1">
+          <mxGeometry height="64" width="280" x="714" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-27" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="Project and Midi Project: the gate tasks (demand tasks) start at Qualify and follow one another." vertex="1">
+          <mxGeometry height="22" width="1300" x="-306" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-28" edge="1" parent="1" source="aXVbU6Tvc9hXwteho5pW-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;labelBackgroundColor=#ffffff;" target="aXVbU6Tvc9hXwteho5pW-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-29" edge="1" parent="1" source="aXVbU6Tvc9hXwteho5pW-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;labelBackgroundColor=#ffffff;" target="aXVbU6Tvc9hXwteho5pW-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-30" edge="1" parent="1" source="aXVbU6Tvc9hXwteho5pW-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;labelBackgroundColor=#ffffff;" target="aXVbU6Tvc9hXwteho5pW-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-31" edge="1" parent="1" source="aXVbU6Tvc9hXwteho5pW-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;labelBackgroundColor=#ffffff;" target="aXVbU6Tvc9hXwteho5pW-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-32" edge="1" parent="1" source="aXVbU6Tvc9hXwteho5pW-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;labelBackgroundColor=#ffffff;" target="aXVbU6Tvc9hXwteho5pW-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-33" edge="1" parent="1" source="aXVbU6Tvc9hXwteho5pW-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;labelBackgroundColor=#ffffff;" target="aXVbU6Tvc9hXwteho5pW-24" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-34" edge="1" parent="1" source="aXVbU6Tvc9hXwteho5pW-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;labelBackgroundColor=#ffffff;" target="aXVbU6Tvc9hXwteho5pW-25" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="aXVbU6Tvc9hXwteho5pW-35" edge="1" parent="1" source="aXVbU6Tvc9hXwteho5pW-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#b85450;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=10;labelBackgroundColor=#ffffff;" target="aXVbU6Tvc9hXwteho5pW-26" value="">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
