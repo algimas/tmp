@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="5">
+<mxfile host="app.diagrams.net" pages="6">
   <diagram name="atlas" id="rkCbxDlybybfm21H8Lg7">
     <mxGraphModel grid="0" page="0" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -1359,6 +1359,89 @@
         </mxCell>
         <mxCell id="6KNgxg2seXNL6WeiOVCH-64" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=10;fontFamily=Helvetica;" value="timecard_user" vertex="1">
           <mxGeometry height="20" width="362" x="-62" y="113" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="LHzAAY2GmFV6evj-VxXD" name="rolesHierarchy">
+    <mxGraphModel dx="2617" dy="1594" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-1" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;it_pps_admin&lt;/b&gt;&lt;br&gt;it_demand_manager&lt;br&gt;it_portfolio_manager&lt;br&gt;it_program_manager&lt;br&gt;it_project_manager&lt;br&gt;it_rate_model_admin&lt;br&gt;pps_admin&lt;br&gt;timeline_admin" vertex="1">
+          <mxGeometry height="118" width="170" x="-390" y="-261" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-2" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;it_demand_user&lt;/b&gt;&lt;br&gt;demand_user" vertex="1">
+          <mxGeometry height="39" width="170" x="-390" y="-129" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-3" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;demand_user&lt;/b&gt;&lt;br&gt;baseline_user&lt;br&gt;pps_resource&lt;br&gt;sn_gf.goal_user_read&lt;br&gt;sn_gf.strategy_planner_read" vertex="1">
+          <mxGeometry height="78" width="170" x="-390" y="-76" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-4" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;timecard_approver&lt;/b&gt;&lt;br&gt;pa_viewer&lt;br&gt;timecard_user" vertex="1">
+          <mxGeometry height="52" width="170" x="-390" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-5" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;program_manager&lt;/b&gt;&lt;br&gt;sn_gf.goal_user&lt;br&gt;sn_gf.strategy_planner&lt;br&gt;sn_ppm_finance_read&lt;br&gt;timecard_approver" vertex="1">
+          <mxGeometry height="78" width="170" x="-390" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-6" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;pps_admin&lt;/b&gt;&lt;br&gt;adt_user&lt;br&gt;assessment_admin&lt;br&gt;demand_manager&lt;br&gt;fiscal_calendar_admin&lt;br&gt;portfolio_manager&lt;br&gt;program_manager&lt;br&gt;project_manager&lt;br&gt;rate_model_admin&lt;br&gt;resource_manager&lt;br&gt;sn_gf.strategy_planner&lt;br&gt;timecard_admin" vertex="1">
+          <mxGeometry height="171" width="190" x="-206" y="-261" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-7" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;resource_manager&lt;/b&gt;&lt;br&gt;rate_model_user&lt;br&gt;resource_user&lt;br&gt;skill_admin&lt;br&gt;timecard_approver" vertex="1">
+          <mxGeometry height="78" width="190" x="-206" y="-76" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-8" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;sn_ppm_finance_read&lt;/b&gt;&lt;br&gt;currency_instance_report_admin&lt;br&gt;fiscal_calendar_user&lt;br&gt;sn_invst_pln.funding_read&lt;br&gt;sn_ppm_read" vertex="1">
+          <mxGeometry height="78" width="190" x="-206" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-9" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;it_project_portfolio_user&lt;/b&gt;&lt;br&gt;project_portfolio_user&lt;br&gt;sn_gf.goal_user" vertex="1">
+          <mxGeometry height="52" width="190" x="-206" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-10" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;it_portfolio_manager&lt;/b&gt;&lt;br&gt;it_demand_manager&lt;br&gt;it_demand_user&lt;br&gt;it_project_manager&lt;br&gt;it_project_portfolio_user&lt;br&gt;it_project_user&lt;br&gt;pa_viewer&lt;br&gt;portfolio_manager&lt;br&gt;resource_user" vertex="1">
+          <mxGeometry height="131" width="170" x="-2" y="-261" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-11" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;project_user&lt;/b&gt;&lt;br&gt;baseline_user&lt;br&gt;planning_console_user&lt;br&gt;pps_resource&lt;br&gt;sn_gf.goal_user&lt;br&gt;sn_gf.strategy_planner&lt;br&gt;sn_gf.strategy_planner_read&lt;br&gt;sn_test_management.tester&lt;br&gt;task_editor&lt;br&gt;timecard_user" vertex="1">
+          <mxGeometry height="144" width="170" x="-2" y="-116" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-12" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;sn_ppm_read&lt;/b&gt;&lt;br&gt;demand_approver&lt;br&gt;pa_viewer&lt;br&gt;planning_console_user&lt;br&gt;sn_gf.goal_user_read&lt;br&gt;timecard_approver" vertex="1">
+          <mxGeometry height="92" width="170" x="-2" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-13" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;it_program_manager&lt;/b&gt;&lt;br&gt;it_demand_user&lt;br&gt;it_project_user&lt;br&gt;pa_viewer&lt;br&gt;program_manager&lt;br&gt;resource_user&lt;br&gt;sn_cim.improvement_requester" vertex="1">
+          <mxGeometry height="105" width="190" x="182" y="-261" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-14" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;it_project_user&lt;/b&gt;&lt;br&gt;it_demand_user&lt;br&gt;it_project_portfolio_user&lt;br&gt;project_user" vertex="1">
+          <mxGeometry height="65" width="190" x="182" y="-142" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-15" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;resource_user&lt;/b&gt;&lt;br&gt;report_group&lt;br&gt;skill_user" vertex="1">
+          <mxGeometry height="52" width="190" x="182" y="-63" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-16" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;timecard_admin&lt;/b&gt;&lt;br&gt;timecard_approver&lt;br&gt;timecard_user" vertex="1">
+          <mxGeometry height="52" width="190" x="182" y="3" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-17" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;financial_mgmt_user&lt;/b&gt;&lt;br&gt;fiscal_calendar_user" vertex="1">
+          <mxGeometry height="39" width="190" x="182" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-18" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;timecard_manager&lt;/b&gt;&lt;br&gt;timecard_admin" vertex="1">
+          <mxGeometry height="39" width="190" x="182" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-19" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;it_project_manager&lt;/b&gt;&lt;br&gt;idea_manager&lt;br&gt;it_demand_manager&lt;br&gt;it_project_user&lt;br&gt;pa_viewer&lt;br&gt;project_manager&lt;br&gt;resource_user&lt;br&gt;timeline_user" vertex="1">
+          <mxGeometry height="118" width="210" x="386" y="-261" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-20" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;project_manager&lt;/b&gt;&lt;br&gt;financial_mgmt_user&lt;br&gt;project_user&lt;br&gt;rate_model_user&lt;br&gt;scrum_admin&lt;br&gt;scrum_user&lt;br&gt;sn_gf.goal_user&lt;br&gt;sn_gf.strategy_planner&lt;br&gt;sn_invst_pln.std_user&lt;br&gt;sn_invst_pln_investment_user&lt;br&gt;sn_test_management.test_manager&lt;br&gt;timecard_approver&lt;br&gt;view_changer" vertex="1">
+          <mxGeometry height="184" width="210" x="386" y="-129" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-21" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;idea_manager_professional&lt;/b&gt;&lt;br&gt;idea_manager" vertex="1">
+          <mxGeometry height="39" width="210" x="386" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-22" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;business_stakeholder&lt;/b&gt;&lt;br&gt;approver_user&lt;br&gt;cmdb_read&lt;br&gt;pa_viewer&lt;br&gt;sn_align_core.ap_read_only&lt;br&gt;sn_align_ws.spw_capacity_read&lt;br&gt;sn_change_read&lt;br&gt;sn_gf.goal_user_read&lt;br&gt;sn_incident_comments_write&lt;br&gt;sn_incident_read&lt;br&gt;sn_investment_funding_read&lt;br&gt;sn_itfm_read&lt;br&gt;sn_ppm_finance_read&lt;br&gt;sn_ppm_read&lt;br&gt;sn_problem_read&lt;br&gt;sn_release_read&lt;br&gt;sn_request_approver_read&lt;br&gt;sn_request_comments_write&lt;br&gt;sn_request_read" vertex="1">
+          <mxGeometry height="263" width="210" x="386" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-23" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;it_demand_manager&lt;/b&gt;&lt;br&gt;demand_manager&lt;br&gt;idea_manager&lt;br&gt;it_demand_user&lt;br&gt;it_project_user&lt;br&gt;resource_user&lt;br&gt;sn_cim.improvement_requester&lt;br&gt;timeline_user" vertex="1">
+          <mxGeometry height="118" width="200" x="-393" y="182" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-24" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;demand_manager&lt;/b&gt;&lt;br&gt;demand_user&lt;br&gt;financial_mgmt_user&lt;br&gt;idea_manager&lt;br&gt;project_user&lt;br&gt;rate_model_user&lt;br&gt;scrum_admin&lt;br&gt;scrum_user&lt;br&gt;sn_gf.goal_user&lt;br&gt;sn_gf.strategy_planner&lt;br&gt;sn_invst_pln.std_user&lt;br&gt;sn_invst_pln_investment_user&lt;br&gt;view_changer" vertex="1">
+          <mxGeometry height="184" width="200" x="-156" y="183" as="geometry" />
+        </mxCell>
+        <mxCell id="tEmV71FyAGoDaYj1OBVb-25" parent="1" style="rounded=1;arcSize=4;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=2;fontSize=11;fontFamily=Helvetica;" value="&lt;b&gt;portfolio_manager&lt;/b&gt;&lt;br&gt;itfm_planner&lt;br&gt;pa_viewer&lt;br&gt;project_portfolio_user&lt;br&gt;sn_gf.goal_user&lt;br&gt;sn_gf.strategy_planner&lt;br&gt;sn_invst_pln.sn_spm_funding_user" vertex="1">
+          <mxGeometry height="105" width="200" x="98" y="185" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
