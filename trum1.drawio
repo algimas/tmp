@@ -1,419 +1,369 @@
 <mxfile host="app.diagrams.net" pages="6">
   <diagram name="atlas" id="rkCbxDlybybfm21H8Lg7">
-    <mxGraphModel grid="0" page="0" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="3417" dy="1594" grid="0" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-114" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="pm_project (Project)" vertex="1">
-          <mxGeometry height="125" width="320" x="-809" y="-294" as="geometry" />
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-3" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="pm_project (Project)" vertex="1">
+          <mxGeometry height="125" width="320" x="-813" y="-271" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-115" parent="IjL-0hsXUFEsGCZoJ1u3-114" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-4" parent="GxcE0qnCUwuM39NNhPtN-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
           <mxGeometry height="21" width="320" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-116" parent="IjL-0hsXUFEsGCZoJ1u3-114" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="number (PRJ...)" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-5" parent="GxcE0qnCUwuM39NNhPtN-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="number (PRJ...)" vertex="1">
           <mxGeometry height="21" width="320" y="47" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-117" parent="IjL-0hsXUFEsGCZoJ1u3-114" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="project_type, u_project_category, state: which projects get a row" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-6" parent="GxcE0qnCUwuM39NNhPtN-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="project_type, u_project_category, state: which projects get a row" vertex="1">
           <mxGeometry height="36" width="320" y="68" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-118" parent="IjL-0hsXUFEsGCZoJ1u3-114" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="u_baseline_start_date, u_baseline_end_date" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-7" parent="GxcE0qnCUwuM39NNhPtN-3" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="u_baseline_start_date, u_baseline_end_date" vertex="1">
           <mxGeometry height="21" width="320" y="104" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-119" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="pm_project_task (WBS task)" vertex="1">
-          <mxGeometry height="68" width="320" x="-809" y="-104" as="geometry" />
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-8" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="pm_project_task (WBS task)" vertex="1">
+          <mxGeometry height="68" width="320" x="-813" y="-81" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-120" parent="IjL-0hsXUFEsGCZoJ1u3-119" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-9" parent="GxcE0qnCUwuM39NNhPtN-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
           <mxGeometry height="21" width="320" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-121" parent="IjL-0hsXUFEsGCZoJ1u3-119" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; top_task → pm_project" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-10" parent="GxcE0qnCUwuM39NNhPtN-8" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; top_task → pm_project" vertex="1">
           <mxGeometry height="21" width="320" y="47" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-122" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#f5f5f5;strokeColor=#666666;swimlaneFillColor=#ffffff;" value="resource_type_definition (Cost type)" vertex="1">
-          <mxGeometry height="83" width="320" x="-809" y="26" as="geometry" />
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-11" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#f5f5f5;strokeColor=#666666;swimlaneFillColor=#ffffff;" value="resource_type_definition (Cost type)" vertex="1">
+          <mxGeometry height="83" width="320" x="-813" y="49" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-123" parent="IjL-0hsXUFEsGCZoJ1u3-122" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-12" parent="GxcE0qnCUwuM39NNhPtN-11" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
           <mxGeometry height="21" width="320" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-124" parent="IjL-0hsXUFEsGCZoJ1u3-122" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="name, e.g. Fixed capacity costs, External consultancy" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-13" parent="GxcE0qnCUwuM39NNhPtN-11" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="name, e.g. Fixed capacity costs, External consultancy" vertex="1">
           <mxGeometry height="36" width="320" y="47" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-125" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#f5f5f5;strokeColor=#666666;swimlaneFillColor=#ffffff;" value="time_card (Time card)" vertex="1">
-          <mxGeometry height="47" width="320" x="-809" y="156" as="geometry" />
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-14" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#f5f5f5;strokeColor=#666666;swimlaneFillColor=#ffffff;" value="time_card (Time card)" vertex="1">
+          <mxGeometry height="47" width="320" x="-813" y="179" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-126" parent="IjL-0hsXUFEsGCZoJ1u3-125" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-15" parent="GxcE0qnCUwuM39NNhPtN-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
           <mxGeometry height="21" width="320" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-127" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;" value="cost_plan (Cost plan)" vertex="1">
-          <mxGeometry height="131" width="360" x="-399" y="-294" as="geometry" />
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-16" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;" value="cost_plan (Cost plan)" vertex="1">
+          <mxGeometry height="131" width="360" x="-403" y="-271" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-128" parent="IjL-0hsXUFEsGCZoJ1u3-127" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-17" parent="GxcE0qnCUwuM39NNhPtN-16" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
           <mxGeometry height="21" width="360" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-129" parent="IjL-0hsXUFEsGCZoJ1u3-127" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; task → pm_project" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-18" parent="GxcE0qnCUwuM39NNhPtN-16" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; task → pm_project" vertex="1">
           <mxGeometry height="21" width="360" y="47" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-130" parent="IjL-0hsXUFEsGCZoJ1u3-127" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; resource_type → cost type" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-19" parent="GxcE0qnCUwuM39NNhPtN-16" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; resource_type → cost type" vertex="1">
           <mxGeometry height="21" width="360" y="68" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-131" parent="IjL-0hsXUFEsGCZoJ1u3-127" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="u_project_or_costcenter: project | costcenter | empty" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-20" parent="GxcE0qnCUwuM39NNhPtN-16" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="u_project_or_costcenter: project | costcenter | empty" vertex="1">
           <mxGeometry height="21" width="360" y="89" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-132" parent="IjL-0hsXUFEsGCZoJ1u3-127" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="is_labor_cost_plan" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-21" parent="GxcE0qnCUwuM39NNhPtN-16" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="is_labor_cost_plan" vertex="1">
           <mxGeometry height="21" width="360" y="110" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-133" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#ffffff;" value="fm_expense_line (Expense line)" vertex="1">
-          <mxGeometry height="314" width="380" x="-399" y="-104" as="geometry" />
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-22" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#ffe6cc;strokeColor=#d79b00;swimlaneFillColor=#ffffff;" value="fm_expense_line (Expense line)" vertex="1">
+          <mxGeometry height="314" width="380" x="-403" y="-81" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-134" parent="IjL-0hsXUFEsGCZoJ1u3-133" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-23" parent="GxcE0qnCUwuM39NNhPtN-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
           <mxGeometry height="21" width="380" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-135" parent="IjL-0hsXUFEsGCZoJ1u3-133" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; task → pm_project or pm_project_task" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-24" parent="GxcE0qnCUwuM39NNhPtN-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; task → pm_project or pm_project_task" vertex="1">
           <mxGeometry height="21" width="380" y="47" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-136" parent="IjL-0hsXUFEsGCZoJ1u3-133" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; cost_plan → cost_plan (can be empty)" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-25" parent="GxcE0qnCUwuM39NNhPtN-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; cost_plan → cost_plan (can be empty)" vertex="1">
           <mxGeometry height="21" width="380" y="68" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-137" parent="IjL-0hsXUFEsGCZoJ1u3-133" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; time_card → time_card (time card lines)" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-26" parent="GxcE0qnCUwuM39NNhPtN-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; time_card → time_card (time card lines)" vertex="1">
           <mxGeometry height="21" width="380" y="89" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-138" parent="IjL-0hsXUFEsGCZoJ1u3-133" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; parent, base_expense → fm_expense_line (derived lines)" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-27" parent="GxcE0qnCUwuM39NNhPtN-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; parent, base_expense → fm_expense_line (derived lines)" vertex="1">
           <mxGeometry height="21" width="380" y="110" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-139" parent="IjL-0hsXUFEsGCZoJ1u3-133" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; resource_type → cost type" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-28" parent="GxcE0qnCUwuM39NNhPtN-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; resource_type → cost type" vertex="1">
           <mxGeometry height="21" width="380" y="131" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-140" parent="IjL-0hsXUFEsGCZoJ1u3-133" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;amount&lt;/b&gt; [€]" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-29" parent="GxcE0qnCUwuM39NNhPtN-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;amount&lt;/b&gt; [€]" vertex="1">
           <mxGeometry height="21" width="380" y="152" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-141" parent="IjL-0hsXUFEsGCZoJ1u3-133" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;date&lt;/b&gt;: the cost date, decides the month of the actual" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-30" parent="GxcE0qnCUwuM39NNhPtN-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;date&lt;/b&gt;: the cost date, decides the month of the actual" vertex="1">
           <mxGeometry height="21" width="380" y="173" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-142" parent="IjL-0hsXUFEsGCZoJ1u3-133" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="month: yyyy-MM, time card lines only" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-31" parent="GxcE0qnCUwuM39NNhPtN-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="month: yyyy-MM, time card lines only" vertex="1">
           <mxGeometry height="21" width="380" y="194" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-143" parent="IjL-0hsXUFEsGCZoJ1u3-133" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="process_date: when the nightly job booked the line" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-32" parent="GxcE0qnCUwuM39NNhPtN-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="process_date: when the nightly job booked the line" vertex="1">
           <mxGeometry height="21" width="380" y="215" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-144" parent="IjL-0hsXUFEsGCZoJ1u3-133" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="sys_updated_on (&quot;Updated&quot;): last change of the record" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-33" parent="GxcE0qnCUwuM39NNhPtN-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="sys_updated_on (&quot;Updated&quot;): last change of the record" vertex="1">
           <mxGeometry height="21" width="380" y="236" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-145" parent="IjL-0hsXUFEsGCZoJ1u3-133" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="u_buchungsdatum, u_belegdatum, u_geschjahr, u_periode: SAP posting date, document date, fiscal year, period (SAP lines)" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-34" parent="GxcE0qnCUwuM39NNhPtN-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="u_buchungsdatum, u_belegdatum, u_geschjahr, u_periode: SAP posting date, document date, fiscal year, period (SAP lines)" vertex="1">
           <mxGeometry height="36" width="380" y="257" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-146" parent="IjL-0hsXUFEsGCZoJ1u3-133" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="state, recalled" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-35" parent="GxcE0qnCUwuM39NNhPtN-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="state, recalled" vertex="1">
           <mxGeometry height="21" width="380" y="293" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-147" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;" value="cost_plan_breakdown (one row per cost plan and month)" vertex="1">
-          <mxGeometry height="204" width="360" x="81" y="-294" as="geometry" />
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-36" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;" value="cost_plan_breakdown (one row per cost plan and month)" vertex="1">
+          <mxGeometry height="204" width="360" x="77" y="-271" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-148" parent="IjL-0hsXUFEsGCZoJ1u3-147" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-37" parent="GxcE0qnCUwuM39NNhPtN-36" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
           <mxGeometry height="21" width="360" y="42" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-149" parent="IjL-0hsXUFEsGCZoJ1u3-147" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; cost_plan → cost_plan" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-38" parent="GxcE0qnCUwuM39NNhPtN-36" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; cost_plan → cost_plan" vertex="1">
           <mxGeometry height="21" width="360" y="63" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-150" parent="IjL-0hsXUFEsGCZoJ1u3-147" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; task → pm_project (the report reads by it)" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-39" parent="GxcE0qnCUwuM39NNhPtN-36" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; task → pm_project (the report reads by it)" vertex="1">
           <mxGeometry height="21" width="360" y="84" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-151" parent="IjL-0hsXUFEsGCZoJ1u3-147" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; fiscal_period → fiscal_period (month)" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-40" parent="GxcE0qnCUwuM39NNhPtN-36" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; fiscal_period → fiscal_period (month)" vertex="1">
           <mxGeometry height="21" width="360" y="105" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-152" parent="IjL-0hsXUFEsGCZoJ1u3-147" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="breakdown_type: requirement | task | portfolio (report: requirement)" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-41" parent="GxcE0qnCUwuM39NNhPtN-36" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="breakdown_type: requirement | task | portfolio (report: requirement)" vertex="1">
           <mxGeometry height="36" width="360" y="126" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-153" parent="IjL-0hsXUFEsGCZoJ1u3-147" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;actual&lt;/b&gt; [€]: filled by ServiceNow" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-42" parent="GxcE0qnCUwuM39NNhPtN-36" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;actual&lt;/b&gt; [€]: filled by ServiceNow" vertex="1">
           <mxGeometry height="21" width="360" y="162" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-154" parent="IjL-0hsXUFEsGCZoJ1u3-147" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="cost_default_currency: LIVE plan [€]" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-43" parent="GxcE0qnCUwuM39NNhPtN-36" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="cost_default_currency: LIVE plan [€]" vertex="1">
           <mxGeometry height="21" width="360" y="183" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-155" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#9673a6;swimlaneFillColor=#ffffff;" value="cost_plan_breakdown_baseline (baseline per cost plan and month)" vertex="1">
-          <mxGeometry height="168" width="360" x="81" y="36" as="geometry" />
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-44" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#9673a6;swimlaneFillColor=#ffffff;" value="cost_plan_breakdown_baseline (baseline per cost plan and month)" vertex="1">
+          <mxGeometry height="168" width="360" x="77" y="59" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-156" parent="IjL-0hsXUFEsGCZoJ1u3-155" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-45" parent="GxcE0qnCUwuM39NNhPtN-44" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
           <mxGeometry height="21" width="360" y="42" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-157" parent="IjL-0hsXUFEsGCZoJ1u3-155" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; parent → cost_plan_baseline" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-46" parent="GxcE0qnCUwuM39NNhPtN-44" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; parent → cost_plan_baseline" vertex="1">
           <mxGeometry height="21" width="360" y="63" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-158" parent="IjL-0hsXUFEsGCZoJ1u3-155" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; planned_task_baseline → planned_task_baseline" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-47" parent="GxcE0qnCUwuM39NNhPtN-44" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; planned_task_baseline → planned_task_baseline" vertex="1">
           <mxGeometry height="21" width="360" y="84" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-159" parent="IjL-0hsXUFEsGCZoJ1u3-155" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; fiscal_period → fiscal_period" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-48" parent="GxcE0qnCUwuM39NNhPtN-44" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; fiscal_period → fiscal_period" vertex="1">
           <mxGeometry height="21" width="360" y="105" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-160" parent="IjL-0hsXUFEsGCZoJ1u3-155" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="breakdown_type = requirement" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-49" parent="GxcE0qnCUwuM39NNhPtN-44" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="breakdown_type = requirement" vertex="1">
           <mxGeometry height="21" width="360" y="126" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-161" parent="IjL-0hsXUFEsGCZoJ1u3-155" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;cost_default_currency&lt;/b&gt;: baseline [€]" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-50" parent="GxcE0qnCUwuM39NNhPtN-44" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;cost_default_currency&lt;/b&gt;: baseline [€]" vertex="1">
           <mxGeometry height="21" width="360" y="147" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-162" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#f5f5f5;strokeColor=#666666;swimlaneFillColor=#ffffff;" value="fiscal_period (Fiscal period)" vertex="1">
-          <mxGeometry height="89" width="360" x="81" y="306" as="geometry" />
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-55" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#9673a6;swimlaneFillColor=#ffffff;" value="planned_task_baseline (Project baseline)" vertex="1">
+          <mxGeometry height="104" width="320" x="-813" y="369" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-163" parent="IjL-0hsXUFEsGCZoJ1u3-162" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
-          <mxGeometry height="21" width="360" y="26" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-164" parent="IjL-0hsXUFEsGCZoJ1u3-162" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="fiscal_type = month" vertex="1">
-          <mxGeometry height="21" width="360" y="47" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-165" parent="IjL-0hsXUFEsGCZoJ1u3-162" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="name &quot;FY26/27: Jul&quot;: month and fiscal year" vertex="1">
-          <mxGeometry height="21" width="360" y="68" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-166" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#9673a6;swimlaneFillColor=#ffffff;" value="planned_task_baseline (Project baseline)" vertex="1">
-          <mxGeometry height="104" width="320" x="-809" y="346" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-167" parent="IjL-0hsXUFEsGCZoJ1u3-166" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-56" parent="GxcE0qnCUwuM39NNhPtN-55" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
           <mxGeometry height="21" width="320" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-168" parent="IjL-0hsXUFEsGCZoJ1u3-166" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; top_task → pm_project" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-57" parent="GxcE0qnCUwuM39NNhPtN-55" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; top_task → pm_project" vertex="1">
           <mxGeometry height="21" width="320" y="47" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-169" parent="IjL-0hsXUFEsGCZoJ1u3-166" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="u_current_baseline = true: the baseline the report uses" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-58" parent="GxcE0qnCUwuM39NNhPtN-55" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="u_current_baseline = true: the baseline the report uses" vertex="1">
           <mxGeometry height="36" width="320" y="68" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-170" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#9673a6;swimlaneFillColor=#ffffff;" value="cost_plan_baseline (Cost plan in the baseline)" vertex="1">
-          <mxGeometry height="110" width="380" x="-399" y="346" as="geometry" />
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-59" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#9673a6;swimlaneFillColor=#ffffff;" value="cost_plan_baseline (Cost plan in the baseline)" vertex="1">
+          <mxGeometry height="110" width="380" x="-403" y="369" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-171" parent="IjL-0hsXUFEsGCZoJ1u3-170" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-60" parent="GxcE0qnCUwuM39NNhPtN-59" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;PK&lt;/b&gt; sys_id" vertex="1">
           <mxGeometry height="21" width="380" y="26" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-172" parent="IjL-0hsXUFEsGCZoJ1u3-170" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; planned_task_baseline → planned_task_baseline" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-61" parent="GxcE0qnCUwuM39NNhPtN-59" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; planned_task_baseline → planned_task_baseline" vertex="1">
           <mxGeometry height="21" width="380" y="47" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-173" parent="IjL-0hsXUFEsGCZoJ1u3-170" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; resource_type → cost type" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-62" parent="GxcE0qnCUwuM39NNhPtN-59" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;FK&lt;/b&gt; resource_type → cost type" vertex="1">
           <mxGeometry height="21" width="380" y="68" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-174" parent="IjL-0hsXUFEsGCZoJ1u3-170" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="u_project_or_costcenter" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-63" parent="GxcE0qnCUwuM39NNhPtN-59" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="u_project_or_costcenter" vertex="1">
           <mxGeometry height="21" width="380" y="89" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-175" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="u_st_atlas_report (ATLAS Report, remote table) - one row per project, reporting month = last month" vertex="1">
-          <mxGeometry height="429" width="450" x="561" y="-294" as="geometry" />
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-64" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;whiteSpace=wrap;fontSize=12;fontColor=#000000;verticalAlign=top;fillColor=#fff2cc;strokeColor=#d6b656;swimlaneFillColor=#ffffff;" value="u_st_atlas_report (ATLAS Report, remote table) - one row per project, reporting month = last month" vertex="1">
+          <mxGeometry height="465" width="450" x="557" y="-271" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-176" parent="IjL-0hsXUFEsGCZoJ1u3-175" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;S&lt;/b&gt; Curr. FY Baseline [€] = Σ baseline of the FY months (project cost plans)" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-65" parent="GxcE0qnCUwuM39NNhPtN-64" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;S&lt;/b&gt; Curr. FY Baseline [€] = Σ baseline of the FY months (project cost plans)" vertex="1">
           <mxGeometry height="36" width="450" y="42" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-177" parent="IjL-0hsXUFEsGCZoJ1u3-175" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;T&lt;/b&gt; Curr. FY Actuals [€] = Σ actual of the FY months (all cost plans)" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-66" parent="GxcE0qnCUwuM39NNhPtN-64" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;T&lt;/b&gt; Curr. FY Actuals [€] = Σ actual of the FY months (all cost plans)" vertex="1">
           <mxGeometry height="21" width="450" y="78" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-178" parent="IjL-0hsXUFEsGCZoJ1u3-175" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;U&lt;/b&gt; Curr. FY Expense Lines [€] = Σ amount of the expense lines of the project dated in the FY" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-67" parent="GxcE0qnCUwuM39NNhPtN-64" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;U&lt;/b&gt; Curr. FY Expense Lines [€] = Σ amount of the expense lines of the project dated in the FY" vertex="1">
           <mxGeometry height="36" width="450" y="99" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-179" parent="IjL-0hsXUFEsGCZoJ1u3-175" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;V&lt;/b&gt; Curr. FY Remaining [€] = S - T" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-68" parent="GxcE0qnCUwuM39NNhPtN-64" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;V&lt;/b&gt; Curr. FY Remaining [€] = S - T" vertex="1">
           <mxGeometry height="21" width="450" y="135" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-180" parent="IjL-0hsXUFEsGCZoJ1u3-175" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;W&lt;/b&gt; Curr. FY Budget Spent [%] = T / AI (Curr. FY Baseline - Total) x 100" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-69" parent="GxcE0qnCUwuM39NNhPtN-64" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;W&lt;/b&gt; Curr. FY Budget Spent [%] = T / AJ (Curr. FY Baseline - Total) x 100" vertex="1">
           <mxGeometry height="36" width="450" y="156" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-181" parent="IjL-0hsXUFEsGCZoJ1u3-175" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;X&lt;/b&gt; All FY Baseline [€] = Σ baseline, all months (project cost plans)" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-70" parent="GxcE0qnCUwuM39NNhPtN-64" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;X&lt;/b&gt; All FY Baseline [€] = Σ baseline, all months (project cost plans)" vertex="1">
           <mxGeometry height="21" width="450" y="192" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-182" parent="IjL-0hsXUFEsGCZoJ1u3-175" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;Y&lt;/b&gt; All FY Actuals [€] = Σ actual, all months (all cost plans)" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-71" parent="GxcE0qnCUwuM39NNhPtN-64" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;Y&lt;/b&gt; All FY Actuals [€] = Σ actual, all months (all cost plans)" vertex="1">
           <mxGeometry height="21" width="450" y="213" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-183" parent="IjL-0hsXUFEsGCZoJ1u3-175" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;Z&lt;/b&gt; All FY Expense Lines [€] = Σ amount of all expense lines of the project" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-72" parent="GxcE0qnCUwuM39NNhPtN-64" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;Z&lt;/b&gt; All FY Expense Lines [€] = Σ amount of all expense lines of the project" vertex="1">
           <mxGeometry height="36" width="450" y="234" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-184" parent="IjL-0hsXUFEsGCZoJ1u3-175" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;AA&lt;/b&gt; All FY Remaining [€] = X - Y" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-73" parent="GxcE0qnCUwuM39NNhPtN-64" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;AA&lt;/b&gt; All FY Remaining [€] = X - Y" vertex="1">
           <mxGeometry height="21" width="450" y="270" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-185" parent="IjL-0hsXUFEsGCZoJ1u3-175" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;AB&lt;/b&gt; Not booked Expense Lines [€] = Z - Y: expense lines not (yet) booked as actuals" vertex="1">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-74" parent="GxcE0qnCUwuM39NNhPtN-64" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;AB&lt;/b&gt; All FY Budget Spent [%] = Y / AM (All FY Baseline - Total) x 100 (V05)" vertex="1">
           <mxGeometry height="36" width="450" y="291" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-186" parent="IjL-0hsXUFEsGCZoJ1u3-175" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;AO, AP, AQ&lt;/b&gt; Internal / External / Separate All FY Actuals [€] = part of Y on cost plans of each cost type group (other cost types and rows without a cost plan count only in Y)" vertex="1">
-          <mxGeometry height="51" width="450" y="327" as="geometry" />
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-75" parent="GxcE0qnCUwuM39NNhPtN-64" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;AC&lt;/b&gt; Not booked Expense Lines [€] = Z - Y: expense lines not (yet) booked as actuals" vertex="1">
+          <mxGeometry height="36" width="450" y="327" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-187" parent="IjL-0hsXUFEsGCZoJ1u3-175" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;AY, AZ, BA&lt;/b&gt; Mth INTERNAL / EXTERNAL / TOTAL Actuals [€] = actual of the reporting month (project cost plans; Fixed and Flex capacity costs internal, External consultancy external)" vertex="1">
-          <mxGeometry height="51" width="450" y="378" as="geometry" />
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-76" parent="GxcE0qnCUwuM39NNhPtN-64" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;AP, AQ, AR&lt;/b&gt; Internal / External / Separate All FY Actuals [€] = part of Y on cost plans of each cost type group (other cost types and rows without a cost plan count only in Y)" vertex="1">
+          <mxGeometry height="51" width="450" y="363" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-188" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-115" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-121" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-77" parent="GxcE0qnCUwuM39NNhPtN-64" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=6;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;" value="&lt;b&gt;AZ, BA, BB&lt;/b&gt; Mth INTERNAL / EXTERNAL / TOTAL Actuals [€] = actual of the reporting month (project cost plans; Fixed and Flex capacity costs internal, External consultancy external)" vertex="1">
+          <mxGeometry height="51" width="450" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-78" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-10" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="-824" y="-257.5" />
-              <mxPoint x="-824" y="-46.5" />
+              <mxPoint x="-828" y="-234.5" />
+              <mxPoint x="-828" y="-23.5" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-189" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-115" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-129" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-79" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-4" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-18" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-190" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-128" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERoneToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-149" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-80" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-17" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERoneToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-38" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-191" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-163" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=ERoneToMany;startArrow=ERmandOne;endFill=0;startFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-151" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-83" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=ERzeroToMany;startArrow=ERzeroToOne;endFill=0;startFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-25" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="462" y="342.5" />
-              <mxPoint x="462" y="-178.5" />
+              <mxPoint x="-5" y="-234.5" />
+              <mxPoint x="-5" y="-2.5" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-192" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-163" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-159" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-84" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-4" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-24" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-193" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-128" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=ERzeroToMany;startArrow=ERzeroToOne;endFill=0;startFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-136" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-85" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-9" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-24" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-194" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-115" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-135" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-86" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-15" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERzeroToMany;startArrow=ERzeroToOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-26" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-195" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-120" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-135" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-87" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-12" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-28" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-196" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-126" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERzeroToMany;startArrow=ERzeroToOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-137" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-88" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-12" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-19" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-197" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-123" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-139" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-198" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-123" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-130" value="">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-199" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-115" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-168" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-90" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-57" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="-853" y="-257.5" />
-              <mxPoint x="-853" y="403.5" />
+              <mxPoint x="-851" y="-234.5" />
+              <mxPoint x="-851" y="426.5" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-200" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-167" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-172" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-91" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-56" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-61" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-201" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-171" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERoneToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-157" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-92" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-60" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERoneToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-46" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-202" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-167" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-158" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-93" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-47" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="-464" y="382.5" />
-              <mxPoint x="-464" y="481" />
-              <mxPoint x="36" y="481" />
-              <mxPoint x="36" y="130.5" />
+              <mxPoint x="-468" y="405.5" />
+              <mxPoint x="-468" y="504" />
+              <mxPoint x="32" y="504" />
+              <mxPoint x="32" y="153.5" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-203" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-123" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-173" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-94" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-12" style="edgeStyle=entityRelationEdgeStyle;fontSize=10;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;strokeColor=#333333;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-62" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-204" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-140" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#2e7d32;fontColor=#2e7d32;labelBackgroundColor=#ffffff;dashed=1;dashPattern=4 4;" target="IjL-0hsXUFEsGCZoJ1u3-153" value="nightly by ServiceNow: amount → actual of the month of date">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-95" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-29" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#2e7d32;fontColor=#2e7d32;labelBackgroundColor=#ffffff;dashed=1;dashPattern=4 4;" target="GxcE0qnCUwuM39NNhPtN-42" value="nightly by ServiceNow: amount → actual of the month of date">
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="165" y="-30" as="offset" />
             <Array as="points">
-              <mxPoint x="21" y="58.5" />
-              <mxPoint x="21" y="-121.5" />
+              <mxPoint x="17" y="81.5" />
+              <mxPoint x="17" y="-98.5" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-205" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-153" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#1f5fbf;fontColor=#1f5fbf;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-177" value="Σ actual">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-96" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-42" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#1f5fbf;fontColor=#1f5fbf;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-66" value="Σ actual">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="476" y="-121.5" />
-              <mxPoint x="476" y="-205.5" />
+              <mxPoint x="472" y="-98.5" />
+              <mxPoint x="472" y="-182.5" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-206" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-153" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#1f5fbf;fontColor=#1f5fbf;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-182" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-97" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-42" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#1f5fbf;fontColor=#1f5fbf;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-71" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="476" y="-121.5" />
-              <mxPoint x="476" y="-70.5" />
+              <mxPoint x="472" y="-98.5" />
+              <mxPoint x="472" y="-47.5" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-207" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-153" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#1f5fbf;fontColor=#1f5fbf;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-187" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-98" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-42" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#1f5fbf;fontColor=#1f5fbf;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-77" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="476" y="-121.5" />
-              <mxPoint x="476" y="109.5" />
+              <mxPoint x="472" y="-98.5" />
+              <mxPoint x="472" y="168.5" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-208" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-161" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#7b4fa0;fontColor=#7b4fa0;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-176" value="Σ baseline">
-          <mxGeometry relative="1" x="-0.0831" y="-34" as="geometry">
-            <mxPoint as="offset" />
-            <Array as="points">
-              <mxPoint x="496" y="193.5" />
-              <mxPoint x="496" y="-234" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-209" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-161" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#7b4fa0;fontColor=#7b4fa0;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-181" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-99" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-50" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#7b4fa0;fontColor=#7b4fa0;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-65" value="Σ baseline">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="507" y="193.5" />
-              <mxPoint x="507" y="-91.5" />
+              <mxPoint x="492" y="216.5" />
+              <mxPoint x="492" y="-211" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-210" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-140" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#d06000;fontColor=#d06000;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-178" value="Σ amount by date (V03)">
-          <mxGeometry relative="1" x="0.0055" y="12" as="geometry">
-            <mxPoint as="offset" />
-            <Array as="points">
-              <mxPoint x="51" y="58.5" />
-              <mxPoint x="51" y="-38" />
-              <mxPoint x="521" y="-38" />
-              <mxPoint x="521" y="-177" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-211" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-140" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#d06000;fontColor=#d06000;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-183" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-100" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-50" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#7b4fa0;fontColor=#7b4fa0;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-70" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="51" y="58.5" />
-              <mxPoint x="51" y="-27" />
-              <mxPoint x="536" y="-27" />
-              <mxPoint x="536" y="-42" />
+              <mxPoint x="508" y="216.5" />
+              <mxPoint x="508" y="-68.5" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-212" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;arcSize=4;fontSize=11;fontColor=#000000;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;How an actual gets its month (ServiceNow, nightly)&lt;/b&gt;&lt;br&gt;Each processed expense line is added to the &quot;actual&quot; of the breakdown row of its cost plan and of the month of its &lt;b&gt;date&lt;/b&gt;.&lt;br&gt;- Time card lines: the worked days (a week over a month end is split).&lt;br&gt;- SAP lines: date = 15th of the SAP posting month (samples on KON).&lt;br&gt;Example: EXP0342847, date 01-07-2026, 690.00 → FY26/27: Jul; EXP0355750, date 15-09-2026, -38,541.67 → FY26/27: Sep." vertex="1">
-          <mxGeometry height="116" width="450" x="561" y="175" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-213" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;arcSize=4;fontSize=11;fontColor=#000000;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Actuals (T, Y, AO to AQ, AY to BA)&lt;/b&gt;&lt;br&gt;Read from cost_plan_breakdown.actual: the values of Project Workspace, Financials. Remaining (V, AA) and Budget Spent (W) are calculated from them.&lt;br&gt;T, Y and AO to AQ: all cost plans. AY to BA: reporting month, project cost plans only." vertex="1">
-          <mxGeometry height="78" width="450" x="561" y="311" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-214" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;arcSize=4;fontSize=11;fontColor=#000000;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;Expense line check (V03, built 17-12-2026)&lt;/b&gt;&lt;br&gt;U and Z: Σ fm_expense_line.amount where task = project, as on the Expense Lines tab: with or without a cost plan, processed or pending. A line on a project task has a copy on the project, so task lines are not added.&lt;br&gt;U: Date in the fiscal year of the reporting month. Z: all dates. Rounded to cents." vertex="1">
-          <mxGeometry height="91" width="450" x="561" y="406" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-215" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;arcSize=4;fontSize=11;fontColor=#000000;fillColor=#f5f5f5;strokeColor=#666666;" value="&lt;b&gt;Why AB (Z - Y) is not 0&lt;/b&gt;&lt;br&gt;- Expense lines without a cost plan: ServiceNow never books them (+).&lt;br&gt;- Lines waiting for the nightly job Process Expense Allocation (+ until the run).&lt;br&gt;- Actuals booked on cost plans without expense lines (-).&lt;br&gt;KON, 17-12-2026 10:40, 61 projects: not 0 in 15, +23,885.79 net (7 projects without cost plan +141,914.13; 1 pending +1,575.00; 7 booked without expense lines -119,603.34)." vertex="1">
-          <mxGeometry height="103" width="450" x="562" y="518" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-216" parent="1" style="point;html=1;strokeColor=none;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="1" width="1" x="-809" y="634" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-217" parent="1" style="point;html=1;strokeColor=none;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="1" width="1" x="-719" y="634" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-218" parent="1" style="point;html=1;strokeColor=none;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="1" width="1" x="-809" y="660" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-219" parent="1" style="point;html=1;strokeColor=none;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="1" width="1" x="-719" y="660" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-220" parent="1" style="point;html=1;strokeColor=none;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="1" width="1" x="-809" y="686" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-221" parent="1" style="point;html=1;strokeColor=none;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="1" width="1" x="-719" y="686" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-222" parent="1" style="point;html=1;strokeColor=none;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="1" width="1" x="-809" y="712" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-223" parent="1" style="point;html=1;strokeColor=none;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="1" width="1" x="-719" y="712" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-224" parent="1" style="point;html=1;strokeColor=none;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="1" width="1" x="-809" y="738" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-225" parent="1" style="point;html=1;strokeColor=none;fillColor=none;" value="" vertex="1">
-          <mxGeometry height="1" width="1" x="-719" y="738" as="geometry" />
-        </mxCell>
-        <mxCell id="IjL-0hsXUFEsGCZoJ1u3-226" edge="1" parent="1" source="IjL-0hsXUFEsGCZoJ1u3-153" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#1f5fbf;fontColor=#1f5fbf;labelBackgroundColor=#ffffff;" target="IjL-0hsXUFEsGCZoJ1u3-186" value="">
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-101" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-29" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#d06000;fontColor=#d06000;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-67" value="Σ amount by date (V03)">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="476" y="-121.5" />
-              <mxPoint x="476" y="58.5" />
+              <mxPoint x="47" y="81.5" />
+              <mxPoint x="47" y="-17" />
+              <mxPoint x="517" y="-17" />
+              <mxPoint x="517" y="-154" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-102" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-29" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#d06000;fontColor=#d06000;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-72" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="47" y="81.5" />
+              <mxPoint x="47" y="-4" />
+              <mxPoint x="532" y="-4" />
+              <mxPoint x="532" y="-19" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-103" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;arcSize=4;fontSize=11;fontColor=#000000;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;How an actual gets its month (ServiceNow, nightly)&lt;/b&gt;&lt;br&gt;Each processed expense line is added to the &quot;actual&quot; of the breakdown row of its cost plan and of the month of its &lt;b&gt;date&lt;/b&gt;." vertex="1">
+          <mxGeometry height="59" width="450" x="557" y="234" as="geometry" />
+        </mxCell>
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-104" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;arcSize=4;fontSize=11;fontColor=#000000;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Actuals (T, Y, AP to AR, AZ to BB)&lt;/b&gt;&lt;br&gt;Read from cost_plan_breakdown.actual: the values of Project Workspace, Financials. Remaining (V, AA) and Budget Spent (W, AB) are calculated from them.&lt;br&gt;T, Y and AP to AR: all cost plans. AZ to BB: reporting month, project cost plans only." vertex="1">
+          <mxGeometry height="77" width="450" x="557" y="307" as="geometry" />
+        </mxCell>
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-105" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacing=8;arcSize=4;fontSize=11;fontColor=#000000;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;Expense line check&lt;/b&gt;&lt;br&gt;U and Z: Σ fm_expense_line.amount where task = project, as on the Expense Lines tab: with or without a cost plan, processed or pending. A line on a project task has a copy on the project, so task lines are not added.&lt;br&gt;U: Date in the fiscal year of the reporting month. Z: all dates. Rounded to cents." vertex="1">
+          <mxGeometry height="87" width="450" x="557" y="408" as="geometry" />
+        </mxCell>
+        <mxCell id="GxcE0qnCUwuM39NNhPtN-129" edge="1" parent="1" source="GxcE0qnCUwuM39NNhPtN-42" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeWidth=2;endArrow=block;endFill=1;fontSize=10;strokeColor=#1f5fbf;fontColor=#1f5fbf;labelBackgroundColor=#ffffff;" target="GxcE0qnCUwuM39NNhPtN-76" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="472" y="-98.5" />
+              <mxPoint x="472" y="117.5" />
             </Array>
           </mxGeometry>
         </mxCell>
