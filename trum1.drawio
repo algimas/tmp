@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="10">
+<mxfile host="app.diagrams.net" pages="11">
   <diagram name="atlas" id="rkCbxDlybybfm21H8Lg7">
     <mxGraphModel dx="3417" dy="1594" grid="0" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -1598,7 +1598,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ECW97NxFeUSNFQolY8RW" name="STRY0143003">
-    <mxGraphModel dx="2066" dy="1138" grid="0" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2066" dy="1194" grid="0" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1705,6 +1705,110 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="TCKlS0oe2s74cKdfga-a-36" edge="1" parent="1" source="TCKlS0oe2s74cKdfga-a-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;endArrow=block;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#333333;strokeWidth=2;fontSize=12;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;startArrow=block;" target="TCKlS0oe2s74cKdfga-a-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="1zPvIAloyaWvUuI8gTz8" name="STRY0142429">
+    <mxGraphModel dx="2866" dy="1594" grid="0" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-1" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=18;fontStyle=1;fontColor=#000000;strokeColor=none;fillColor=none;" value="STRY0142429 Similar Demand Detection - solution concept, architecture view" vertex="1">
+          <mxGeometry height="28" width="1300" x="-507" y="-257" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-3" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#666666;dashed=1;strokeWidth=1;verticalAlign=top;align=left;spacingLeft=10;spacingTop=2;fontSize=12;fontStyle=1;fontColor=#333333;" value="ServiceNow instance trumpfgenaipov (PoC)" vertex="1">
+          <mxGeometry height="818" width="1110" x="-507" y="-203" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-4" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#cccccc;verticalAlign=top;align=left;spacingLeft=10;spacingTop=3;fontSize=12;fontStyle=1;fontColor=#666666;" value="Demand form" vertex="1">
+          <mxGeometry height="216" width="1086" x="-495" y="-177" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-5" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#cccccc;verticalAlign=top;align=left;spacingLeft=10;spacingTop=3;fontSize=12;fontStyle=1;fontColor=#666666;" value="On the server &lt;span style=&quot;font-weight:normal;&quot;&gt;- application Otto for SPM&lt;/span&gt;" vertex="1">
+          <mxGeometry height="338" width="1086" x="-495" y="97" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-6" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=10;whiteSpace=wrap;html=1;fillColor=#fafafa;strokeColor=#cccccc;verticalAlign=top;align=left;spacingLeft=10;spacingTop=3;fontSize=12;fontStyle=1;fontColor=#666666;" value="Data" vertex="1">
+          <mxGeometry height="114" width="1086" x="-495" y="491" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-7" parent="1" style="rounded=1;absoluteArcSize=1;arcSize=14;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#666666;verticalAlign=top;align=left;spacingLeft=10;spacingTop=3;fontSize=12;fontColor=#000000;" value="&lt;b&gt;AI Search&lt;/b&gt;&lt;br&gt;shipped, run by ServiceNow" vertex="1">
+          <mxGeometry height="308" width="250" x="323" y="117" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;absoluteArcSize=1;arcSize=14;align=center;spacing=8;fontSize=12;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Demand manager&lt;/b&gt;&lt;br&gt;Opens a saved demand and clicks the button. Decides whether a match is a duplicate" vertex="1">
+          <mxGeometry height="76" width="210" x="-477" y="-147" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;absoluteArcSize=1;arcSize=14;align=left;spacing=8;fontSize=12;fillColor=#ffffff;strokeColor=#666666;" value="&lt;b&gt;Button &quot;Identify similar demands&quot;&lt;/b&gt;&lt;br&gt;Checks this demand. Nothing runs without a click" vertex="1">
+          <mxGeometry height="76" width="330" x="-117" y="-147" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;absoluteArcSize=1;arcSize=14;align=center;spacing=8;fontSize=12;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Banner&lt;/b&gt;&lt;br&gt;The first three matches, or &quot;No similar demands identified.&quot;" vertex="1">
+          <mxGeometry height="78" width="210" x="-477" y="-53" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;absoluteArcSize=1;arcSize=14;align=left;spacing=8;fontSize=12;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;" value="&lt;b&gt;Related list &quot;Similar Demands&quot;&lt;/b&gt;&lt;br&gt;All saved matches with their state.&lt;br&gt;Shipped by ServiceNow, added to the form" vertex="1">
+          <mxGeometry height="78" width="250" x="323" y="-53" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;absoluteArcSize=1;arcSize=14;align=left;spacing=8;fontSize=12;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;" value="&lt;b&gt;trumpf.spm.similar_demands.config&lt;/b&gt;&lt;br&gt;Which index, and the lowest similarity that is shown (0.86).&lt;br&gt;Empty: the button works as shipped" vertex="1">
+          <mxGeometry height="92" width="250" x="-477" y="259" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;absoluteArcSize=1;arcSize=14;align=left;spacing=8;fontSize=12;fillColor=#ffffff;strokeColor=#666666;" value="&lt;b&gt;SPMClientUtilsAjax&lt;/b&gt;&lt;br&gt;Checks the write access, saves the matches on the demand" vertex="1">
+          <mxGeometry height="62" width="330" x="-117" y="127" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;absoluteArcSize=1;arcSize=14;align=left;spacing=8;fontSize=12;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;" value="&lt;b&gt;SPMNowAssistCommonService&lt;/b&gt;&lt;br&gt;Class that ServiceNow leaves empty for own code&lt;br&gt;&lt;br&gt;&lt;b&gt;New function, before the search:&lt;/b&gt;&lt;br&gt;- takes the compared fields from the index&lt;br&gt;- makes plain text, without HTML tags and pictures&lt;br&gt;- asks for a search by meaning only, with the own limit&lt;br&gt;&lt;br&gt;The search itself stays with the shipped function" vertex="1">
+          <mxGeometry height="166" width="330" x="-117" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;absoluteArcSize=1;arcSize=14;align=left;spacing=8;fontSize=12;fillColor=#ffffff;strokeColor=#666666;" value="&lt;b&gt;Search&lt;/b&gt; &lt;span style=&quot;font-family:Courier New;font-size:11px;&quot;&gt;RAGRetrievalAPI&lt;/span&gt;&lt;br&gt;Returns the demands at or above the limit, the most similar one first" vertex="1">
+          <mxGeometry height="72" width="226" x="335" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;absoluteArcSize=1;arcSize=14;align=left;spacing=8;fontSize=12;fillColor=#ffe6cc;strokeColor=#d79b00;strokeWidth=2;" value="&lt;b&gt;Index &quot;TrumpfSimilarDemand&quot;&lt;/b&gt;&lt;br&gt;Name, Current state, Problem description, Target state, In scope.&lt;br&gt;At most 500 words per demand" vertex="1">
+          <mxGeometry height="82" width="226" x="335" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;absoluteArcSize=1;arcSize=14;align=left;spacing=8;fontSize=12;fillColor=#ffffff;strokeColor=#666666;" value="&lt;b&gt;Index &quot;SimilarDemand&quot;&lt;/b&gt;&lt;br&gt;Shipped, not used any more" vertex="1">
+          <mxGeometry height="48" width="226" x="335" y="367" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;absoluteArcSize=1;arcSize=14;align=center;spacing=8;fontSize=12;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;b&gt;ServiceNow Embedding (E5)&lt;/b&gt;&lt;br&gt;Turns a text into numbers that stand for its meaning" vertex="1">
+          <mxGeometry height="84" width="180" x="683" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;absoluteArcSize=1;arcSize=14;align=left;spacing=8;fontSize=12;fillColor=#ffffff;strokeColor=#666666;" value="&lt;b&gt;How a demand gets into the index&lt;/b&gt;&lt;br&gt;Each time it is saved. Once for all demands with &quot;Index All Tables&quot;, done on DEV&amp;nbsp;&lt;span style=&quot;white-space:nowrap;&quot;&gt;28-12&lt;/span&gt;" vertex="1">
+          <mxGeometry height="76" width="250" x="-477" y="519" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;absoluteArcSize=1;arcSize=14;align=left;spacing=8;fontSize=12;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;Demand&lt;/b&gt; &lt;span style=&quot;font-family:Courier New;font-size:11px;&quot;&gt;dmn_demand&lt;/span&gt;&lt;br&gt;5k demands on this instance. The matches of the last check are saved in &lt;span style=&quot;font-family:Courier New;font-size:11px;&quot;&gt;similar_demands&lt;/span&gt;" vertex="1">
+          <mxGeometry height="76" width="330" x="-117" y="519" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=middle;absoluteArcSize=1;arcSize=14;align=left;spacing=8;fontSize=12;fillColor=#ffffff;strokeColor=#666666;" value="&lt;b&gt;Who does what&lt;/b&gt;&lt;br&gt;AI Search compares the texts by their meaning. There is no language model and no prompt. The demand manager decides.&lt;br&gt;&lt;br&gt;&lt;b&gt;Why an own index&lt;/b&gt;&lt;br&gt;The shipped one holds Name, Description and Business value. The own one can be changed without changing a record of ServiceNow.&lt;br&gt;&lt;br&gt;&lt;b&gt;Why by meaning only&lt;/b&gt;&lt;br&gt;The shipped button also searches by words, and its limit does not hold there.&lt;br&gt;&lt;br&gt;&lt;b&gt;What it costs&lt;/b&gt;&lt;br&gt;No assist was counted in the tests. The price list has no entry for this search." vertex="1">
+          <mxGeometry height="366" width="240" x="623" y="-177" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-22" edge="1" parent="1" source="2QOhzH2nnb4w-qR8-7pn-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;endArrow=block;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#333333;strokeWidth=2;fontSize=12;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="2QOhzH2nnb4w-qR8-7pn-9" value="&lt;b&gt;1&lt;/b&gt; click">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-23" edge="1" parent="1" source="2QOhzH2nnb4w-qR8-7pn-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;endArrow=block;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#333333;strokeWidth=2;fontSize=12;exitX=0.7273;exitY=1;exitDx=0;exitDy=0;entryX=0.7273;entryY=0;entryDx=0;entryDy=0;" target="2QOhzH2nnb4w-qR8-7pn-13" value="&lt;b&gt;2&lt;/b&gt; ID of the demand">
+          <mxGeometry relative="1" x="0.32" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-24" edge="1" parent="1" source="2QOhzH2nnb4w-qR8-7pn-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;endArrow=block;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#333333;strokeWidth=2;fontSize=12;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="2QOhzH2nnb4w-qR8-7pn-14" value="&lt;b&gt;3&lt;/b&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-25" edge="1" parent="1" source="2QOhzH2nnb4w-qR8-7pn-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;endArrow=block;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#333333;strokeWidth=2;fontSize=12;exitX=1;exitY=0.0361;exitDx=0;exitDy=0;entryX=0;entryY=0.9167;entryDx=0;entryDy=0;" target="2QOhzH2nnb4w-qR8-7pn-15" value="&lt;b&gt;4&lt;/b&gt; text">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-26" edge="1" parent="1" source="2QOhzH2nnb4w-qR8-7pn-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;endArrow=block;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#333333;strokeWidth=2;fontSize=12;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;startArrow=block;" target="2QOhzH2nnb4w-qR8-7pn-16" value="&lt;b&gt;5&lt;/b&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-27" edge="1" parent="1" source="2QOhzH2nnb4w-qR8-7pn-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;endArrow=block;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#333333;strokeWidth=2;fontSize=12;exitX=0;exitY=0.1667;exitDx=0;exitDy=0;entryX=1;entryY=0.8065;entryDx=0;entryDy=0;" target="2QOhzH2nnb4w-qR8-7pn-13" value="&lt;b&gt;6&lt;/b&gt; matches">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-28" edge="1" parent="1" source="2QOhzH2nnb4w-qR8-7pn-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;endArrow=block;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#333333;strokeWidth=2;fontSize=12;exitX=0.1212;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="2QOhzH2nnb4w-qR8-7pn-10" value="&lt;b&gt;7&lt;/b&gt; matches">
+          <mxGeometry relative="1" x="0.3" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-29" edge="1" parent="1" source="2QOhzH2nnb4w-qR8-7pn-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=9;html=1;fontSize=11;endArrow=block;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#333333;strokeWidth=2;fontSize=12;exitX=1;exitY=0.7105;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="2QOhzH2nnb4w-qR8-7pn-11" value="&lt;b&gt;8&lt;/b&gt; saved matches">
+          <mxGeometry relative="1" x="-0.45" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-30" edge="1" parent="1" source="2QOhzH2nnb4w-qR8-7pn-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;endArrow=block;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#333333;strokeWidth=2;fontSize=12;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.4819;entryDx=0;entryDy=0;" target="2QOhzH2nnb4w-qR8-7pn-14" value="setting">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-31" edge="1" parent="1" source="2QOhzH2nnb4w-qR8-7pn-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;endArrow=block;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#333333;strokeWidth=2;fontSize=12;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="2QOhzH2nnb4w-qR8-7pn-14" value="texts of this demand">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-32" edge="1" parent="1" source="2QOhzH2nnb4w-qR8-7pn-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;endArrow=block;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#333333;strokeWidth=2;fontSize=12;exitX=1;exitY=0.2895;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="2QOhzH2nnb4w-qR8-7pn-7" value="texts of all demands">
+          <mxGeometry relative="1" x="-0.25" as="geometry" />
+        </mxCell>
+        <mxCell id="2QOhzH2nnb4w-qR8-7pn-33" edge="1" parent="1" source="2QOhzH2nnb4w-qR8-7pn-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=11;endArrow=block;labelBackgroundColor=#ffffff;strokeColor=#333333;fontColor=#333333;strokeWidth=2;fontSize=12;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;startArrow=block;" target="2QOhzH2nnb4w-qR8-7pn-18" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
